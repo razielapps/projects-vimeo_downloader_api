@@ -434,3 +434,5 @@ For issues and questions:
 ---
 
 **Note**: This tool should only be used for downloading content you have permission to download, in compliance with Vimeo's Terms of Service and applicable copyright laws.
+
+Made by Conscience Ekhomwandolor with [tap_drf](https://github.com/razielapps/tap_drf)
